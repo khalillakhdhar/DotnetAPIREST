@@ -1,0 +1,6 @@
+@DotnetAPIREST_HostAddress = http://localhost:5014
+
+GET {{DotnetAPIREST_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

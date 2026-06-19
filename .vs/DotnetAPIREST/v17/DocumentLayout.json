@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|c:\\users\\khali\\source\\repos\\dotnetapirest\\controller\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|solutionrelative:controller\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|c:\\users\\khali\\source\\repos\\dotnetapirest\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|solutionrelative:models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|c:\\users\\khali\\source\\repos\\dotnetapirest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|c:\\users\\khali\\source\\repos\\dotnetapirest\\dotnetapirest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|solutionrelative:dotnetapirest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|c:\\users\\khali\\source\\repos\\dotnetapirest\\controller\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|solutionrelative:controller\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|c:\\users\\khali\\source\\repos\\dotnetapirest\\dotnetapirest.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|solutionrelative:dotnetapirest.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|c:\\users\\khali\\source\\repos\\dotnetapirest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FDDE4DE5-11E1-4D98-8F14-5FE5E6E2C98C}|DotnetAPIREST.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DotnetAPIREST",
+              "DocumentMoniker": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\DotnetAPIREST.csproj",
+              "RelativeDocumentMoniker": "DotnetAPIREST.csproj",
+              "ToolTip": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\DotnetAPIREST.csproj",
+              "RelativeToolTip": "DotnetAPIREST.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-19T13:50:45.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\Models\\Patient.cs",
+              "RelativeToolTip": "Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:10:23.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientsController.cs",
+              "DocumentMoniker": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\Controller\\PatientsController.cs",
+              "RelativeDocumentMoniker": "Controller\\PatientsController.cs",
+              "ToolTip": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\Controller\\PatientsController.cs",
+              "RelativeToolTip": "Controller\\PatientsController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T13:51:47.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\Controller\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controller\\HomeController.cs",
+              "ToolTip": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\Controller\\HomeController.cs",
+              "RelativeToolTip": "Controller\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T13:33:28.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-19T13:26:59.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T13:22:33.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DotnetAPIREST.http",
+              "DocumentMoniker": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\DotnetAPIREST.http",
+              "RelativeDocumentMoniker": "DotnetAPIREST.http",
+              "ToolTip": "C:\\Users\\khali\\source\\repos\\DotnetAPIREST\\DotnetAPIREST.http",
+              "RelativeToolTip": "DotnetAPIREST.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-19T13:22:23.323Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
